@@ -1,0 +1,9 @@
+
+<div>
+  <label for="nome">Nome</label>
+  <input id="nome" [(ngModel)]="nome" />
+  <label for="telefone">Telefone</label>
+  <input id="telefone" [(ngModel)]="telefone" />
+  <p *ngIf="nome">Nome: {{ nome }}</p>
+  <p-button [label]="labelNovoContato" (click)="novoContato()"></p-button>
+</div>
